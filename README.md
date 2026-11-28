@@ -23,7 +23,7 @@ agents/                      baseline-analyst, blind-judge, competitive-intel, d
 ## Install
 
 ```bash
-git clone https://github.com/<you>/consulting-orchestra
+git clone https://github.com/maxnguyen4work-hash/consulting-orchestra
 cp -r consulting-orchestra/skills/engagement-manager ~/.claude/skills/
 mkdir -p ~/.claude/agents/consulting && cp consulting-orchestra/agents/*.md ~/.claude/agents/consulting/
 ```
