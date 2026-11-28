@@ -31,3 +31,7 @@ mkdir -p ~/.claude/agents/consulting && cp consulting-orchestra/agents/*.md ~/.c
 Then in Claude Code type `/engagement-manager`, or just ask a strategy question such as "should we enter market X?".
 
 **Optional:** the deck builder needs Node + `pptxgenjs`, and some trace and render scripts need Python 3. `deck-scout` looks for a folder of reference decks. Set its path where the files say `<your-reference-decks-folder>`.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
